@@ -1,0 +1,100 @@
+{
+  "test_case_results": [
+    {
+      "test_case_id": "RHSCPFOCBH_TEST_1",
+      "evaluation_result": "CORRECT",
+      "title": "When two notes are added, then the page should consist of at least two HTML list items and the notes list should be rendered using a unique key as a prop for each note item",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RHSCPFOCBH_TEST_2",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of an HTML main heading element with text content as \"Notes\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RHSCPFOCBH_TEST_3",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of an HTML form element",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RHSCPFOCBH_TEST_4",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of an HTML input element with the placeholder as \"Title\" and type attribute value as \"text\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RHSCPFOCBH_TEST_5",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of an HTML textarea element with the placeholder as \"Take a Note...\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RHSCPFOCBH_TEST_6",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of an HTML button element with text content as \"Add\" and type attribute value as \"submit\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RHSCPFOCBH_TEST_7",
+      "evaluation_result": "CORRECT",
+      "title": "Page should initially consist of an HTML image element with alt attribute value as \"notes empty\" and src as the given notes empty image URL",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RHSCPFOCBH_TEST_8",
+      "evaluation_result": "CORRECT",
+      "title": "Page should initially consist of an HTML main heading element with text content as \"No Notes Yet\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RHSCPFOCBH_TEST_9",
+      "evaluation_result": "CORRECT",
+      "title": "Page should initially consist of an HTML paragraph element with text content as \"Notes you add will appear here\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RHSCPFOCBH_TEST_10",
+      "evaluation_result": "CORRECT",
+      "title": "When a non-empty value is provided in the HTML input element with the placeholder as \"Title\", then the value provided should be updated in the value of the input element",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RHSCPFOCBH_TEST_11",
+      "evaluation_result": "CORRECT",
+      "title": "When a non-empty value is provided in the HTML textarea element with the placeholder as \"Take a Note...\", then the value provided should be updated in the value of the textarea element",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RHSCPFOCBH_TEST_12",
+      "evaluation_result": "CORRECT",
+      "title": "When non-empty values are provided for a title and note and the Add button is clicked, the values inside the input and textarea elements should be updated to their initial values",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RHSCPFOCBH_TEST_13",
+      "evaluation_result": "CORRECT",
+      "title": "When non-empty values are provided for a title and note and the Add button is clicked, then the page should consist of at least one HTML unordered list element to display the list of notes items",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RHSCPFOCBH_TEST_14",
+      "evaluation_result": "CORRECT",
+      "title": "When non-empty values are provided for a title and note and the Add button is clicked, then the page should consist of at least one HTML list item to display the list of notes items",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RHSCPFOCBH_TEST_15",
+      "evaluation_result": "CORRECT",
+      "title": "When non-empty values are provided for a title and note and the Add button is clicked, then the page should consist of an HTML main heading element with text content as the title provided",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RHSCPFOCBH_TEST_16",
+      "evaluation_result": "CORRECT",
+      "title": "When non-empty values are provided for a title and note and the Add button is clicked, then the page should consist of an HTML paragraph element with text content as note provided",
+      "errorMessages": []
+    }
+  ]
+}
